@@ -1,0 +1,7 @@
+{
+  "name": "Sơn Lâm Hướng Nghiệp - AI Career Guidance",
+  "description": "Ứng dụng hướng nghiệp thông minh dành cho học sinh vùng cao, tích hợp AI phân tích văn hóa bản địa và cơ hội sinh kế địa phương với quy trình kiểm soát nhân văn.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
